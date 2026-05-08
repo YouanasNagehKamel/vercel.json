@@ -1,5 +1,7 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/roastmylife.html" }
+  "version": 2,
+  "routes": [
+    { "src": "/", "dest": "/roastmylife.html" },
+    { "src": "/(.*)", "dest": "/roastmylife.html" }
   ]
 }
